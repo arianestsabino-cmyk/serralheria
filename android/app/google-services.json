@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "499374300607",
+    "project_id": "serralheria-44e2f",
+    "storage_bucket": "serralheria-44e2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499374300607:android:542c24211eca90736f150a",
+        "android_client_info": {
+          "package_name": "com.synergyhub.boatscoutUi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBF4kDZ3sLtHNDBA5XZFEoRo8_7vlmarQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
